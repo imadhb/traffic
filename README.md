@@ -1,5 +1,9 @@
 # Traffic Prediction and Route Analysis Application
 
+**What it is:** a mobile app that predicts travel time in traffic for a route.  
+**Built with:** React Native, Flask, scikit-learn, pandas and the Google Maps API.  
+**Highlights:** collects and cleans route data, trains a regression model and serves predictions through a REST API.
+
 An intelligent traffic prediction and route optimization mobile application that leverages machine learning to provide accurate travel time estimates and real-time navigation assistance.
 
 ## 🚀 Project Overview
