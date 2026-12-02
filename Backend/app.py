@@ -78,7 +78,6 @@ def predict_traffic():
             destination_coords["latitude"],
             destination_coords["longitude"],
             travel_time,
-            traffic_time,
             distance
         ]]
 

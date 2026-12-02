@@ -15,7 +15,7 @@ MODEL_FILE = os.path.join(BASE_DIR,"traffic_model.pkl")
 data = pd.read_csv(DATA_FILE)
 
 # Features and target
-features = data[["origin_lat", "origin_lng", "destination_lat", "destination_lng", "travel_time", "traffic_time", "distance"]]
+features = data[["origin_lat", "origin_lng", "destination_lat", "destination_lng", "travel_time", "distance"]]  # never the target itself (that would leak the answer)
 target = data["traffic_time"]
 
 # Scale features
